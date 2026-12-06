@@ -7,6 +7,7 @@ import { faGear, faX } from '@fortawesome/free-solid-svg-icons'
 import { useMediaQuery } from "react-responsive";
 import { useSwipeable } from "react-swipeable";
 
+
 import img4_theme_0 from './images/theme-0/4.png';
 import img8_theme_0 from './images/theme-0/8.png';
 import img16_theme_0 from './images/theme-0/16.png';
@@ -18,6 +19,18 @@ import img512_theme_0 from './images/theme-0/512.png';
 import img1024_theme_0 from './images/theme-0/1024.png';
 import img2048_theme_0 from './images/theme-0/2048.png';
 import img4096_theme_0 from './images/theme-0/4096.png';
+
+// import img4_theme_1 from './images/theme-1/4.png';
+// import img8_theme_1 from './images/theme-1/8.png';
+// import img16_theme_1 from './images/theme-1/16.png';
+// import img32_theme_1 from './images/theme-1/32.png';
+// import img64_theme_1 from './images/theme-1/64.png';
+// import img128_theme_1 from './images/theme-1/128.png';
+// import img256_theme_1 from './images/theme-1/256.png';
+// import img512_theme_1 from './images/theme-1/512.png';
+// import img1024_theme_1 from './images/theme-1/1024.png';
+// import img2048_theme_1 from './images/theme-1/2048.png';
+// import img4096_theme_1 from './images/theme-1/4096.png';
 
 
 const preloadImgList = [
@@ -31,8 +44,22 @@ const preloadImgList = [
 	img512_theme_0,
 	img1024_theme_0,
 	img2048_theme_0,
-	img4096_theme_0
+	img4096_theme_0,
+
+  // img4_theme_1,
+	// img8_theme_1,
+	// img16_theme_1,
+	// img32_theme_1,
+	// img64_theme_1,
+	// img128_theme_1,
+	// img256_theme_1,
+	// img512_theme_1,
+	// img1024_theme_1,
+	// img2048_theme_1,
+	// img4096_theme_1
 ]
+
+
 
 
 function Cells({ size }) {
@@ -48,7 +75,7 @@ const Themes = ['Teema 1']
 function ThemeList(props) {
 	let result = [];
 	for (let i = 0; i < Themes.length; i++) {
-		result.push(<div className={'theme ' + ((props.currentTheme === i) ? 'active' : null)} onClick={() => props.setTheme(i)}>{Themes[i]}</div>)
+		result.push(<div className={'theme' + ((Number(props.currentTheme) === i) ? ' active' : '')} onClick={() => props.onChange(i)}>{Themes[i]}</div>)
 	}
 	return result;
 }
@@ -90,6 +117,11 @@ function App() {
 		},
 		preventScrollOnSwipe: true,
 	});
+
+  const handleThemeChange = (theme) => {
+    setTheme(theme);
+    localStorage.setItem('theme', theme);
+  }
 
 	const isWideScreen = useMediaQuery({ minWidth: 512 });
 
@@ -176,7 +208,7 @@ function App() {
 						}}></FontAwesomeIcon>
 						<h4 style={{ borderBottom: '1px solid black', marginTop: '20px', marginBottom: '15px' }}>Teema <span style={{ color: 'blueviolet' }}>(Lisää tulossa)</span></h4>
 						<div className='theme-container'>
-							<ThemeList currentTheme={theme} setTheme={setTheme}></ThemeList>
+							<ThemeList currentTheme={theme} onChange={handleThemeChange}></ThemeList>
 						</div>
 						<p style={{ marginTop: 'auto', color: 'GrayText', textAlign: 'center', fontSize: '13px', marginBottom: '-10px' }}>Tekijä: Veeti Nerg</p>
 					</div>

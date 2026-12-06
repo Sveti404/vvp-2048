@@ -71,6 +71,7 @@ body,
 	padding: 10px;
 	border-radius: 15px;
 	background-color: rgb(133, 176, 214);
+  cursor: pointer;
 }
 
 .theme.active {
@@ -295,6 +296,61 @@ body,
 	background-image: url('./images/theme-0/4096.png');
 	box-shadow: 0 0 15px 4px #d6b034;
 }
+
+.tile-2-theme-1 {
+	background-image: url('./images/theme-1/2.png');
+}
+.tile-4-theme-1 {
+	background-image: url('./images/theme-1/4.png');
+}
+
+/*
+.tile-8-theme-1 {
+	background-image: url('./images/theme-1/8.png');
+}
+.tile-16-theme-1 {
+	background-image: url('./images/theme-1/16.png');
+}
+.tile-32-theme-1 {
+	background-image: url('./images/theme-1/32.png');
+}
+.tile-64-theme-1 {
+	background-image: url('./images/theme-1/64.png');
+}
+.tile-128-theme-1 {
+	background-image: url('./images/theme-1/128.png');
+}
+.tile-256-theme-1 {
+	background-image: url('./images/theme-1/256.png');
+}
+.tile-512-theme-1 {
+	background-image: url('./images/theme-1/512.png');
+}
+.tile-1024-theme-1 {
+	background-image: url('./images/theme-1/1024.png');
+}
+.tile-2048-theme-1 {
+	background-image: url('./images/theme-1/2048.png');
+}
+.tile-4096-theme-1 {
+	background-image: url('./images/theme-1/4096.png');
+}
+.tile-8192-theme-1 {
+	background-image: url('./images/theme-1/4096.png');
+	box-shadow: 0 0 15px 1px #a8fa8a;
+}
+.tile-16384-theme-1 {
+	background-image: url('./images/theme-1/4096.png');
+	box-shadow: 0 0 15px 1px #5ac7e2;
+}
+.tile-32768-theme-1 {
+	background-image: url('./images/theme-1/4096.png');
+	box-shadow: 0 0 15px 1px #e25ad0;
+}
+.tile-65536-theme-1 {
+	background-image: url('./images/theme-1/4096.png');
+	box-shadow: 0 0 15px 4px #d6b034;
+} */
 
 @media (max-width: 512px) {
 	.game-container {

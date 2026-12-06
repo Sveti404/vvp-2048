@@ -327,7 +327,7 @@ export default function Grid({ setScore, score, restart, setGameOver, setWon, co
 			detectKeyDown(swipeEvent);
 		}
 		
-	}, [swipeEvent])
+	}, [swipeEvent, detectKeyDown])
 
 
 
